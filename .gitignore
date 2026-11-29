@@ -1,0 +1,18 @@
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.log
+
+# Secrets accidentels
+.env
+.env.*
+
+# Artefacts de paquet (à publier via Releases, pas le git)
+*.flatpak
+*.zip
+*.tar.gz
+*.deb
+dist/
+.flatpak-builder/

@@ -1,3 +1,5 @@
+> **Note (2026-11) — historique / historical.** Gest Linux Pro n’est plus distribué dans ce dépôt / Gest Linux Pro is no longer distributed in this repository. Ce fichier est conservé à titre historique ; le texte GPL-3.0-or-later ci-dessous reste inchangé. / This file is kept for historical reference; the GPL-3.0-or-later text below is unchanged. Voir le README de ce dépôt pour les dépôts publics concernés. / See this repository’s README for the public repos where the app is published.
+
 <!-- lang:fr -->
 # Mentions légales — Gest Linux Pro
 
