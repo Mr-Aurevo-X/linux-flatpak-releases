@@ -7,6 +7,10 @@ This repository holds release files only; the app's source code lives in a priva
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LEGAL-Crypto-Tracker.md)
 ![Platform: Linux (Flatpak)](https://img.shields.io/badge/platform-Linux%20(Flatpak)-informational?style=flat-square)
 
+![Crypto Tracker: the home tab](docs/crypto-tracker.webp)
+
+*The picture is shown as an example.*
+
 | App | Latest release | Package |
 | --- | --- | --- |
 | **Crypto Tracker** | [Release page](https://github.com/Mr-Aurevo-X/linux-flatpak-releases/releases/latest) | `org.mraurevox.CryptoTracker.flatpak` |
