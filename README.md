@@ -9,7 +9,11 @@ This repository holds release files only; the app's source code lives in a priva
 
 ![Crypto Tracker: the home tab](docs/crypto-tracker.webp)
 
-*The picture is shown as an example.*
+| Transactions | Allocation | Charts |
+| --- | --- | --- |
+| ![Transactions tab](docs/crypto-tracker-transactions.webp) | ![Allocation tab](docs/crypto-tracker-allocation.webp) | ![Charts tab](docs/crypto-tracker-charts.webp) |
+
+*The pictures are examples: the figures are made up.*
 
 | App | Latest release | Package |
 | --- | --- | --- |
